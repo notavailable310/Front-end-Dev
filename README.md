@@ -1,21 +1,67 @@
-# 🚀 Talha | Freelancer Frontend Developer
+# Talha Shakeel | Frontend Developer Portfolio 🚀
 
-Welcome to my portfolio repository! I am a passionate Frontend Developer specialized in building responsive, high-performance, and pixel-perfect web applications. I love converting design concepts (Figma, Adobe XD) into clean, maintainable, and modern code.
+## About
 
----
+Welcome to my personal portfolio! I am a Frontend Developer passionate about building modern, responsive, and user-friendly web applications using React.js, JavaScript, and Tailwind CSS.
 
-## 🛠️ Tech Stack & Skills
+This portfolio showcases my skills, projects, and experience in frontend development.
 
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js
-- **Styling UI:** Tailwind CSS, Bootstrap
-- **Tools & Version Control:** Git, GitHub, VS Code, npm
-- **Freelance Services:** Figma to HTML/Tailwind, Responsive Web Design, Component Development
+## Live Portfolio
 
----
+🌐 **Website:** https://front-end-dev.vercel.app/
 
-## 🌟 Key Features of This Portfolio
+## Technologies Used
 
-- **Fully Responsive:** Optimized for Mobile, Tablet, and Desktop screens.
-- **Modern UI/UX:** Clean layouts using Tailwind CSS with smooth animations.
-- **Component-Based:** Built using React.js for reusability and fast performance.
-- **Fast Loading:** Highly optimized images and clean code structure.
+- React.js
+- JavaScript (ES6+)
+- Tailwind CSS
+- Framer Motion
+- React Icons
+- Vite
+- Git & GitHub
+
+## Features
+
+- Fully responsive design
+- Modern and clean user interface
+- Smooth animations and transitions
+- Reusable React components
+- Projects showcase
+- About and services sections
+- Contact section
+- Dark mode support
+
+## Installation
+
+1. Clone the repository:
+
+   git clone https://github.com/frontend-dev-683/Front-end-Portfolio-.git
+
+2. Navigate to the project directory:
+
+   cd Front-end-Portfolio-
+
+3. Install dependencies:
+
+   npm install
+
+## Usage
+
+Start the development server:
+
+npm run dev
+
+Open the local URL provided in your terminal.
+
+## Build
+
+Create a production build:
+
+npm run build
+
+## Author
+
+**Talha Shakeel**
+
+- Portfolio: https://front-end-dev.vercel.app/
+- GitHub: https://github.com/frontend-dev-683
